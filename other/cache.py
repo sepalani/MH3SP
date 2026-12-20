@@ -469,6 +469,8 @@ WHITELIST_SERVER = 4
 
 
 class Cache(Logger):
+    SOCKET_TIMEOUT = 10.
+
     def __init__(self, server_id, binary_loader, debug_mode=False,
                  log_to_file=False, log_to_console=False, log_to_window=False,
                  refresh_period=30, ssl_location='cert/crossserverCA/'):
@@ -720,7 +722,7 @@ class Cache(Logger):
                 try:
                     self.socket.settimeout(60.0)
                     self.socket.connect(central_addr)
-                    self.socket.settimeout(None)
+                    self.socket.settimeout(self.SOCKET_TIMEOUT)
                 except socket.error as sck_error:
                     self.error("Failed! {}.".format(sck_error))
                     if connect_timer.elapsed() < 60.0:
@@ -808,6 +810,7 @@ class Cache(Logger):
                         continue
                     
                     client_socket, client_address = new_client
+                    client_socket.settimeout(self.SOCKET_TIMEOUT)
                     self.info("Remote Server connected from {}".format(
                         client_address
                     ))
