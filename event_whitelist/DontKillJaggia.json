@@ -1,0 +1,236 @@
+{
+    "small_monsters": [
+        [],
+        []
+    ],
+    "quest_info": {
+        "quest_id": 61010,
+        "name": "Monspawn Test12",
+        "client": "Rich Hunter",
+        "description": "Hunt 2 Great Jaggi",
+        "details": "I do love the idea of hunting,\nbut I just despise all that\ndanger and dirty gear. Track\ndown a Great Jaggi for me so I\ncan take credit for the hunt.\nThe beast leads a pack of\nJaggi on the Deserted Island.",
+        "success_message": "Complete the Main Quest.",
+        "failure_message": "Reward hits 0, or time\nexpires.",
+        "flags": [
+            [
+                0,
+                0,
+                1,
+                1,
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                1,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+            ],
+            [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+            ],
+            [
+                1,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+            ]
+        ],
+        "penalty_per_cart": 670,
+        "quest_fee": 200,
+        "time_limit": 50,
+        "main_monster_1": 10,
+        "main_monster_2": 11,
+        "location": 8,
+        "quest_rank": 1,
+        "hrp_restriction": 0,
+        "resources": 0,
+        "supply_set_number": 17,
+        "starting_position": 0,
+        "general_enemy_level": 23,
+        "summon": 0,
+        "wave_1_transition_type": 0,
+        "wave_1_transition_target": 0,
+        "wave_1_transition_quantity": 0,
+        "wave_2_transition_type": 0,
+        "wave_2_transition_target": 0,
+        "wave_2_transition_quantity": 0
+    },
+    "large_monsters": {
+        "monster_1": {
+            "type": 12,
+            "starting_area": 0,
+            "boss_id": 0,
+            "spawn_count": 1,
+            "level": 23,
+            "size": 100,
+            "hp_spread": 1,
+            "size_spread": 3
+        },
+        "monster_2": {
+            "type": 12,
+            "starting_area": 0,
+            "boss_id": 0,
+            "spawn_count": 1,
+            "level": 23,
+            "size": 100,
+            "hp_spread": 1,
+            "size_spread": 3
+        },
+        "monster_3": {
+            "type": 0,
+            "starting_area": 0,
+            "boss_id": 0,
+            "spawn_count": 0,
+            "level": 0,
+            "size": 0,
+            "hp_spread": 0,
+            "size_spread": 0
+        }
+    },
+    "objective_details": {
+        "main_quest": {
+            "type": 1,
+            "objective_type": 12,
+            "objective_num": 2,
+            "zenny_reward": 2000,
+            "hrp_reward": 220,
+            "rewards_row_1": [
+                [
+                    307,
+                    1,
+                    2
+                ],
+                [
+                    308,
+                    1,
+                    26
+                ],
+                [
+                    306,
+                    1,
+                    8
+                ],
+                [
+                    309,
+                    1,
+                    18
+                ],
+                [
+                    305,
+                    1,
+                    22
+                ],
+                [
+                    153,
+                    1,
+                    14
+                ],
+                [
+                    342,
+                    8,
+                    10
+                ]
+            ],
+            "rewards_row_2": [
+                [
+                    305,
+                    1,
+                    15
+                ],
+                [
+                    304,
+                    1,
+                    20
+                ],
+                [
+                    304,
+                    2,
+                    12
+                ],
+                [
+                    306,
+                    1,
+                    16
+                ],
+                [
+                    306,
+                    2,
+                    9
+                ],
+                [
+                    153,
+                    1,
+                    20
+                ],
+                [
+                    447,
+                    1,
+                    8
+                ]
+            ]
+        },
+        "subquest_1": {
+            "description": "None",
+            "type": 0,
+            "objective_type": 0,
+            "objective_num": 0,
+            "zenny_reward": 0,
+            "hrp_reward": 0,
+            "rewards_row_1": []
+        },
+        "subquest_2": {
+            "description": "None",
+            "type": 0,
+            "objective_type": 0,
+            "objective_num": 0,
+            "zenny_reward": 0,
+            "hrp_reward": 0,
+            "rewards_row_1": []
+        }
+    },
+    "unknown": {
+        "unk_12": 2,
+        "unk_4": 0,
+        "unk_5": 0,
+        "unk_6": 0,
+        "unk_7": 0,
+        "unkInt0": 0,
+        "unkShort0": 0,
+        "unkByte0": 0,
+        "unkBytes0_0": 0,
+        "unkBytes0_1": 0,
+        "unkBytes0_2": 0,
+        "unkBytes1_0": 0,
+        "unkBytes1_1": 0,
+        "unkBytes1_2": 0,
+        "unkBytes2_0": 0,
+        "unkBytes2_1": 0,
+        "unkUintAlways15": 15,
+        "unkShort1": 0,
+        "unkShort2": 0,
+        "unkByte1": 0,
+        "unkByte2": 0,
+        "unkByte3": 0,
+        "unkByte4": 0,
+        "unkByte7": 0,
+        "unkByte8": 0
+    }
+}
